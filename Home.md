@@ -7,3 +7,13 @@ This library is currently still being developed hence, some features have not be
 If you want to use this library or its code, please remember to give credits as I spend a lot of time researching, planning, learning, etc to make all these features possible. I understand that my code might not be the most efficient as I am still a begineer. You are welcome to contribute any improvements to this project. I would also include the appropriate credits for those who contributed to this project.
 
 If you like this project please do not hesitate to spread the word about my works, donate or just say Thank you. Donations are welcome although due to Paypal Donation Feature not being available in my country, I might have to find an alternative solution such as providing services eg. Support or membership etc.
+
+# Support
+Have a question, suggestions or encounter a bug? You can either create a issue ticket on this project's Github page or contact me at the following platforms:
+
+Email: teamarystal@gmail.com
+Twitter: https://twitter.com/TeamArystal
+Website: Coming Soon
+
+# Credits
+I will update the credits when I have time.
