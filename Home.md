@@ -1,1 +1,9 @@
-Welcome to the ETLibrary wiki!
+#ETLibrary
+A Wolfenstein: Enemy Territory Library, created by blackknight8653, for developers to use in their own third party programs to perform certain functions. This can help save developers time spending on coding certain functions which are already included in this library and focus on other aspects of their projects.
+
+#Author's Note
+This library is currently still being developed hence, some features have not been included. I am doing this during my free time and also based on inspiration. This project started as I, having created some third party tools for Wolfenstein: Enemy Territory, realised that over the course of many of my projects, a huge amount of time was spent recoding features which I have already coded in my previous projects. This results in the reduced in productivity as the time used could be better spent on creating new features for my projects. ETLibrary is the solution and would include features which developers might want to include in their program.
+
+If you want to use this library or its code, please remember to give credits as I spend a lot of time researching, planning, learning, etc to make all these features possible. I understand that my code might not be the most efficient as I am still a begineer. You are welcome to contribute any improvements to this project. I would also include the appropriate credits for those who contributed to this project.
+
+If you like this project please do not hesitate to spread the word about my works, donate or just say Thank you. Donations are welcome although due to Paypal Donation Feature not being available in my country, I might have to find an alternative solution such as providing services eg. Support or membership etc.
