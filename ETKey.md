@@ -15,7 +15,7 @@ This function generates a new ETKey by contacting an Online ETKey Generation Ser
 A list of available Online ETKey Generation Server with their respective ETKey Generation Server Address. The developer of ETLibrary is not the author of any of the Online ETKey Generation Server. All Online ETKey Generation Server are created by other developers and hence, the servers are not maintained by the developer of ETLibrary. In the event the Online ETKey Generation Server goes offline, ETLibrary's GenerateETKey method will not work. You can create your own Online ETKey Generation Server and used it in ETLibrary. This list is updated as of 13 September 2015. It is recommended to use [etkey.org](http://etkey.org/) ETKey Generation Server.  
   
 1. [etkey.org](http://etkey.org/) - ETKey Generation Server Address: `http://www.etkey.org/etkey.php`
-2. [etkey.net](http://www.etkey.net/) - ETKey Generation Server Address: `www.etkey.net/getkey`
+2. [etkey.net](http://www.etkey.net/) - ETKey Generation Server Address: `http://www.etkey.net/getkey`
 
 
 
