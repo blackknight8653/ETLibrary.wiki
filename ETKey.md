@@ -2,6 +2,13 @@
 The ETKey Class consists of functions related to ETKey. ETKey is a file consisting of a unique GUID which is often used in identifying players, saving of XP, admin levels, etc.
 
 ##Functions
+###CheckETKey
+This function checks fs_homepath and fs_basepath of the user's Wolfenstein: Enemy Territory Installation for ETKey.
+  
+**Code Format:** `CheckETKey([fs_homepath], [fs_basepath])`  
+[fs_homepath] - The fs_homepath of the user's Wolfenstein: Enemy Territory Installation.  
+[fs_basepath] - The fs_basepath of the user's Wolfenstein: Enemy Territory Installation.  
+
 ###GenerateETKey (ETKey Generation)
 This function generates a new ETKey by contacting an Online ETKey Generation Server which would generate a new ETKey with a unique GUID and download it onto the user's Wolfenstein: Enemy Territory Installation's etmain directory. This method **requires an internet connection.** It is recommended to add a check for internet connection in your code before using this method.  
   
