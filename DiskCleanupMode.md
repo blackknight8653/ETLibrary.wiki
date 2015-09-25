@@ -12,7 +12,7 @@ For those who are concern over the safety concerns with regards to using such Lo
 **Depends:** Local List which is a text file containing the list of pk3 file names that should be deleted from the user's Wolfenstein: Enemy Territory Installation. An example Local List can be downloaded from the Release Folder of ETLibrary's GitHub Repository. You can also create your own or download Local List from third party sources. However, ETLibrary's Developer is not responsible if any damages result from the use of your own or Local List which you downloaded from third party sources. A tutorial on how you can create your own Local List will be compiled in the future.
     
 **Code Format:** `Basic([fs_homepath], [fs_basepath], [LocalListFilePath])`  
-[fs_homepath] - The fs_homepath of the user's Wolfenstein: Enemy Territory Installation.  
-[fs_basepath] - The fs_basepath of the user's Wolfenstein: Enemy Territory Installation.
+[fs_homepath] - The fs_homepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory  
+[fs_basepath] - The fs_basepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory  
 [LocalListFilePath] - The file path of the Local List.  
 
