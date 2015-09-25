@@ -1,0 +1,62 @@
+#DiskCleanupFunction
+The DiskCleanupFunction Class consists of functions related to cleaning up user's Wolfenstein: Enemy Territory Installation.
+
+##Functions
+###DeleteETKey
+This function checks fs_homepath and fs_basepath of the user's Wolfenstein: Enemy Territory Installation for ETKey and if it exists, the ETKey would be deleted.
+  
+**Code Format:** `DeleteETKey([fs_homepath], [fs_basepath])`  
+[fs_homepath] - The fs_homepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+[fs_basepath] - The fs_basepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+
+###DeleteModKey
+This function checks fs_homepath and fs_basepath of the user's Wolfenstein: Enemy Territory Installation for specified Mod Keys and if the specified mod key exists, it would be deleted.
+
+As of ETLibrary Version 1.0.0.0 Beta, mods which are supported by this function are silent and nitmod.
+  
+**Code Format:** `DeleteModKey([fs_homepath], [fs_basepath], [ModName])`  
+[fs_homepath] - The fs_homepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+[fs_basepath] - The fs_basepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+[ModName] - Name of Mod eg. For silent mod, write `silent`.
+
+List of [ModName] as of ETLibrary Version 1.0.0.0 Beta,
+
+* `silent`
+* `nitmod`    
+
+###DeleteCustomModKey
+This function checks fs_homepath and fs_basepath of the user's Wolfenstein: Enemy Territory Installation for Custom Mod Key not supported by DeleteModKey Function and if it exists, the custom mod key would be deleted.
+  
+**Code Format:** `DeleteCustomModKey([fs_homepath], [fs_basepath], [ModFolderName], [ModKeyFile])`  
+[fs_homepath] - The fs_homepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+[fs_basepath] - The fs_basepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+[ModFolderName] - The mod folder name in the user's Wolfenstein: Enemy Territory Installation. eg. silent mod folder name is `silent`.
+[ModKeyFile] - The mod key in the mod folder located in the user's Wolfenstein: Enemy Territory Installation. eg. The mod key in silent mod is `silent.dat`.    
+
+###DeleteProfiles
+This function checks fs_homepath and fs_basepath of the user's Wolfenstein: Enemy Territory Installation for profiles and if profiles exists, the profiles would be deleted.
+  
+**Code Format:** `DeleteProfiles([fs_homepath], [fs_basepath])`  
+[fs_homepath] - The fs_homepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+[fs_basepath] - The fs_basepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+
+###DeleteTemporaryFiles
+This function checks fs_homepath and fs_basepath of the user's Wolfenstein: Enemy Territory Installation for Temporary Files and if it exists, the temporary files would be deleted.
+  
+**Code Format:** `DeleteTemporaryFiles([fs_homepath], [fs_basepath])`  
+[fs_homepath] - The fs_homepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+[fs_basepath] - The fs_basepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+
+###DeleteUnnecessaryFiles
+This function checks fs_homepath and fs_basepath of the user's Wolfenstein: Enemy Territory Installation for unnecessary files such as .pid, hunkusage.dat and servercache.dat files. If they exists, the ETKey would be deleted.
+  
+**Code Format:** `DeleteUnnecessaryFiles([fs_homepath], [fs_basepath])`  
+[fs_homepath] - The fs_homepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+[fs_basepath] - The fs_basepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+
+###DeleteLogFiles
+This function checks fs_homepath and fs_basepath of the user's Wolfenstein: Enemy Territory Installation for Log Files and if they exists, the log files would be deleted.
+  
+**Code Format:** `DeleteLogFiles([fs_homepath], [fs_basepath])`  
+[fs_homepath] - The fs_homepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+[fs_basepath] - The fs_basepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
