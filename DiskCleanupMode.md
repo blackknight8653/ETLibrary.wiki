@@ -9,7 +9,9 @@ Although it was mentioned earlier that this function does not delete files such 
   
 For those who are concern over the safety concerns with regards to using such Local List, it is always a good habit to check the Local List which you create or download before using them. This is to ensure that no important files are deleted when using the function. The Local List is only used to check what pk3 files should be deleted.
   
-**Depends:** Local List which is a text file containing the list of pk3 file names that should be deleted from the user's Wolfenstein: Enemy Territory Installation. An example Local List can be downloaded from ETLibrary's GitHub Repository: [Link](https://raw.githubusercontent.com/blackknight8653/ETLibrary/master/Examples/Default.txt). You can also create your own or download Local List from third party sources. However, ETLibrary's Developer is not responsible if any damages result from the use of your own or Local List which you downloaded from third party sources. A tutorial on how you can create your own Local List will be compiled in the future.
+**Depends:** Local List which is a text file containing the list of pk3 file names that should be deleted from the user's Wolfenstein: Enemy Territory Installation. An example Local List can be downloaded from ETLibrary's GitHub Repository: [Link](https://raw.githubusercontent.com/blackknight8653/ETLibrary/master/Examples/Default.txt).
+  
+You can also create your own or download Local List from third party sources. However, ETLibrary's Developer is not responsible if any damages result from the use of your own or Local List which you downloaded from third party sources. A tutorial on how you can create your own Local List will be compiled in the future.
     
 **Code Format:** `Basic([fs_homepath], [fs_basepath], [LocalListFilePath])`  
 [fs_homepath] - The fs_homepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory  
