@@ -4,7 +4,8 @@ This is a compiled list of the different class names in ETLibrary. This list wil
 ##Classes
 
 ###Cleanup  
-[DiskCleanupMode](https://github.com/blackknight8653/ETLibrary/wiki/DiskCleanupMode) - Disk Cleanup Mode related Functions
+[DiskCleanupMode](https://github.com/blackknight8653/ETLibrary/wiki/DiskCleanupMode) - Disk Cleanup Mode related Functions  
+[DiskCleanupFunction](https://github.com/blackknight8653/ETLibrary/wiki/DiskCleanupFunction) - Disk Cleanup related Functions.
 
 ###Keys
 [ETKey](https://github.com/blackknight8653/ETLibrary/wiki/ETKey) - ETKey related Functions.
