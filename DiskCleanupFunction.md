@@ -73,3 +73,16 @@ This function delete map files by contacting an Online Map List Server which wou
 A list of available Online Map List Server with their respective Map List Server Address. The developer of ETLibrary is not the author of any of the Online Map List Server unless otherwise stated. All Online Map List Server are created by other developers and hence, the servers are not maintained by the developer of ETLibrary unless otherwise stated. In the event the Online Map List Server goes offline, ETLibrary's DeleteMapFiles method will not work. You can create your own Online Map List Server and used it in ETLibrary.
   
 Currently Unavailable. This list will be updated in the future.
+
+###DeleteUserConfigurationFiles
+This function delete User Configuration Files by contacting an Online User Configuration List Server which would compare the user's Wolfenstein: Enemy Territory Installation's User Configuration files with the list. When all the User Configuration files in the user's Wolfenstein: Enemy Territory Installation are found, all User Configuration files besides those that are found in the User Configuration List are deleted.  This method **requires an internet connection.** It is recommended to add a check for internet connection in your code before using this method.  
+  
+**Code Format:** `DeleteUserConfigurationFiles([fs_homepath], [fs_basepath], [UserConfigurationListServer])`  
+[fs_homepath] - The fs_homepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+[fs_basepath] - The fs_basepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+[UserConfigurationListServer] - The User Configuration List Server Address. eg. `http://example.com/userconfigurationlist.txt`
+
+**User Configuration List Server List**  
+A list of available Online User Configuration List Server with their respective User Configuration List Server Address. The developer of ETLibrary is not the author of any of the Online User Configuration List Server unless otherwise stated. All Online User Configuration List Server are created by other developers and hence, the servers are not maintained by the developer of ETLibrary unless otherwise stated. In the event the Online User Configuration List Server goes offline, ETLibrary's DeleteUserConfigurationFiles method will not work. You can create your own Online User Configuration List Server and used it in ETLibrary.
+  
+Currently Unavailable. This list will be updated in the future.
