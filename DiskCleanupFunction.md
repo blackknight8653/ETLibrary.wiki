@@ -60,3 +60,16 @@ This function checks fs_homepath and fs_basepath of the user's Wolfenstein: Enem
 **Code Format:** `DeleteLogFiles([fs_homepath], [fs_basepath])`  
 [fs_homepath] - The fs_homepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
 [fs_basepath] - The fs_basepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+
+###DeleteMapFiles
+This function delete map files by contacting an Online Map List Server which would compare the user's Wolfenstein: Enemy Territory Installation's map files with the list. When all the map files in the user's Wolfenstein: Enemy Territory Installation are found, they are deleted.  This method **requires an internet connection.** It is recommended to add a check for internet connection in your code before using this method.  
+  
+**Code Format:** `DeleteMapFiles([fs_homepath], [fs_basepath], [MapListServer])`  
+[fs_homepath] - The fs_homepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+[fs_basepath] - The fs_basepath of the user's Wolfenstein: Enemy Territory Installation. eg. C:\Program Files (x86)\Enemy Territory    
+[MapListServer] - The Map List Server Address. eg. `http://example.com/maplist.txt`
+
+**Map List Server List**  
+A list of available Online Map List Server with their respective Map List Server Address. The developer of ETLibrary is not the author of any of the Online Map List Server unless otherwise stated. All Online Map List Server are created by other developers and hence, the servers are not maintained by the developer of ETLibrary unless otherwise stated. In the event the Online Map List Server goes offline, ETLibrary's DeleteMapFiles method will not work. You can create your own Online Map List Server and used it in ETLibrary.
+  
+Currently Unavailable. This list will be updated in the future.
